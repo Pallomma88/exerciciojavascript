@@ -1,11 +1,11 @@
-const numero = 7;
+let numero = 5;
 
-const resultado = {
-    0: "Par",
-    1: "Ímpar"
-};
+let resultado = numero % 2
 
-const classificacao = resultado[numero % 2];
+let ePar = resultado == 0
 
-console.log(`O número ${numero} é: ${classificacao}`);
-    
+if (ePar) {
+    console.log("numero e par")
+} else {
+    console.log("numero e impar")
+}
