@@ -1,4 +1,4 @@
-let numero = 5;
+let numero = 4;
 
 let resultado = numero % 2
 
